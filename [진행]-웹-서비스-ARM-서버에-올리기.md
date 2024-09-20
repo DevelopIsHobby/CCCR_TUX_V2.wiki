@@ -183,3 +183,14 @@ java -jar chattest-0.0.1-SNAPSHOT.jar
 ![image](https://github.com/user-attachments/assets/afe14ea9-cc6c-4295-a207-6a96171a7ad9)
 - 프로필 사진 변경, 피드백 추가 
 
+![image](https://github.com/user-attachments/assets/542ea2db-3388-4c4a-8b0f-eba708c650ee)
+
+![image](https://github.com/user-attachments/assets/efc48846-52ba-4b81-8461-5c474540ab29)
+- 관리자가 아닌 사용자는 공지사항 생성/수정 불가능
+
+![image](https://github.com/user-attachments/assets/0d868c38-96bb-44e4-bad5-e22c7045059e)
+
+![image](https://github.com/user-attachments/assets/bddfa584-7bbc-43b5-93a0-2364339128c8)
+
+![image](https://github.com/user-attachments/assets/e2021b94-3382-4289-8519-bd54031758df)
+- 채팅방도 정상작동 확인
