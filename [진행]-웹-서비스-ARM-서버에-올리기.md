@@ -177,3 +177,9 @@ java -jar chattest-0.0.1-SNAPSHOT.jar
 ![image](https://github.com/user-attachments/assets/e66f7c7b-0715-4986-bef5-2a4e86a5306d)
 
 ![image](https://github.com/user-attachments/assets/c268161d-9dee-47b5-b435-988db96ca930)
+
+4. 정상 작동하는지 확인
+
+![image](https://github.com/user-attachments/assets/afe14ea9-cc6c-4295-a207-6a96171a7ad9)
+- 프로필 사진 변경, 피드백 추가 
+
