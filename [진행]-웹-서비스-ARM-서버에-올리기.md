@@ -180,6 +180,21 @@ java -jar chattest-0.0.1-SNAPSHOT.jar
 
 ![image](https://github.com/user-attachments/assets/c268161d-9dee-47b5-b435-988db96ca930)
 
+
+이미지 파일 업로드를 위해서 다음과 같이 변경한다.
+```
+application.properties
+```
+
+```
+com.chattest.upload.path=/home/user/upload
+com.chattest.upload.url=/home/user/upload
+```
+
+![image](https://github.com/user-attachments/assets/4a153d8d-e619-4d04-b43c-4df9622d1cdc)
+
+이미지를 등록하면 upload디렉토리가 생긴다.
+
 4. 정상 작동하는지 확인
 
 ![image](https://github.com/user-attachments/assets/afe14ea9-cc6c-4295-a207-6a96171a7ad9)
