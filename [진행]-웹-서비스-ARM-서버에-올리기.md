@@ -164,5 +164,16 @@ bootJar {
 이렇게 추가해준다. .jar파일이 있는 터미널로 이동해서
 
 ```
+sudo scp chattest-0.0.1-SNAPSHOT.jar  user@192.168.1.112:~/
+```
+
+![image](https://github.com/user-attachments/assets/59153b5b-ea67-4a3a-b799-84dcd568563f)
+
 
 ```
+java -jar chattest-0.0.1-SNAPSHOT.jar
+```
+
+![image](https://github.com/user-attachments/assets/e66f7c7b-0715-4986-bef5-2a4e86a5306d)
+
+![image](https://github.com/user-attachments/assets/c268161d-9dee-47b5-b435-988db96ca930)
