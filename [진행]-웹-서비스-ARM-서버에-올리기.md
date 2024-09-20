@@ -163,6 +163,8 @@ bootJar {
 ```
 이렇게 추가해준다. .jar파일이 있는 터미널로 이동해서
 
+![image](https://github.com/user-attachments/assets/47098436-5ff3-40c5-be05-b75334de1d3b)
+
 ```
 sudo scp chattest-0.0.1-SNAPSHOT.jar  user@192.168.1.112:~/
 ```
