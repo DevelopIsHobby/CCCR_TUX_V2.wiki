@@ -85,8 +85,11 @@ if __name__ == "__main__":
             raise error
 
 ```
-![image](https://github.com/user-attachments/assets/2c2d076c-0795-4be4-84af-da04aaf570d3)
+
+![image](https://github.com/user-attachments/assets/6840a8ad-5464-4b4e-b3a7-60928a7b1b04)
+
 - 데이터 전송
 
-![image](https://github.com/user-attachments/assets/f57fb9cc-142d-44db-aa89-173d3500eb44)
+![image](https://github.com/user-attachments/assets/a9bc787f-1d12-4328-9ff9-730ff57800cd)
+
 - 마크베이스 대시보드 확인
